@@ -161,10 +161,15 @@ Base URL: `http://localhost:5000/api`
 
 ## Screenshots
 
-> Add screenshots of your running application here:
-- **Dashboard & Task List**: `![Dashboard](./screenshots/dashboard.png)` *(placeholder)*
-- **Create/Edit Task Modal**: `![Task Modal](./screenshots/task-modal.png)` *(placeholder)*
-- **Mobile Responsive View**: `![Mobile View](./screenshots/mobile.png)` *(placeholder)*
+### Dashboard & All Tasks
+![Dashboard](./screenshots/dashboard.png)
+
+### Create New Task Modal
+![Task Modal](./screenshots/task-modal.png)
+
+### Filtered Views (Pending & Completed)
+![Pending Tasks](./screenshots/pending-filter.png)
+![Completed Tasks](./screenshots/completed-filter.png)
 
 ---
 
