@@ -191,15 +191,26 @@ Base URL: `http://localhost:5000/api`
 
 ## AI-Assisted Development Experience
 
-*(Reflect on your experience using AI coding tools during this project—what worked well, what you learned, and how you verified the generated code.)*
+Using AI assistance during development sped up project scaffolding, boilerplate setup, and troubleshooting, while keeping the codebase organized into clear backend (`config`, `models`, `routes`, `controllers`) and frontend (`api`, `components`) layers. Every generated file and endpoint was reviewed and tested locally to ensure proper validation, error handling, and MongoDB Atlas connectivity.
 
 ### Examples of How Code0 Assisted Development
 
 1. **Project Scaffolding & Architecture**:
-   - *Placeholder:* Describe how Code0 helped structure the `TaskFlow/backend` and `TaskFlow/frontend` folders and set up Express + Vite.
-2. **Mongoose Schema & REST API**:
-   - *Placeholder:* Describe how Code0 assisted in writing `models/Task.js` and `controllers/taskController.js` with proper validation and error handling.
-3. **Frontend Components & State Management**:
-   - *Placeholder:* Describe how Code0 helped build reusable React components (`TaskCard`, `TaskModal`, `DashboardStats`) and connect them to Axios.
-4. **Debugging & Verification**:
-   - *Placeholder:* Describe a specific bug or configuration issue Code0 helped you diagnose or fix.
+   - **How it helped**: Structured the separation between `TaskFlow/backend` (Express + Mongoose) and `TaskFlow/frontend` (React + Vite), and set up `.env.example` and `.gitignore` so secrets are never committed.
+   - **Independently verified**: Checked `package.json` scripts, folder paths, and confirmed `.env` is excluded by `.gitignore`.
+   - **Outcome**: Clean, maintainable MERN project structure ready for independent frontend and backend execution.
+
+2. **Mongoose Schema & REST API Validation**:
+   - **How it helped**: Drafted `models/Task.js` with `title`, `description`, `priority` (`Low`/`Medium`/`High`), `status` (`Pending`/`Completed`), and `dueDate`, along with `controllers/taskController.js` CRUD handlers.
+   - **Independently verified**: Tested `POST`, `GET`, `PUT`, and `DELETE` requests against `/api/tasks` and verified invalid ObjectId and missing-title error responses (`400`/`404`).
+   - **Outcome**: Reliable REST API with input validation and consistent JSON error handling.
+
+3. **Frontend Components & Axios Integration**:
+   - **How it helped**: Built reusable React components (`DashboardStats`, `FilterBar`, `TaskCard`, `TaskModal`, `ConfirmDialog`, `Sidebar`) and centralized API calls in `src/api/taskApi.js`.
+   - **Independently verified**: Ran `npm run build` with Vite to confirm zero bundling errors and verified loading/error states and responsive layout.
+   - **Outcome**: Responsive task dashboard with live statistics, search, and status/priority filtering.
+
+4. **Database Connection & Environment Debugging**:
+   - **How it helped**: Diagnosed MongoDB Atlas connection failures caused by missing `.env` variables and unwhitelisted IP addresses in Atlas Network Access.
+   - **Independently verified**: Configured `TaskFlow/.env`, updated MongoDB Atlas IP Access List, and confirmed `MongoDB Connected` and `/api/health` returned `ok`.
+   - **Outcome**: Stable end-to-end connection between the React frontend, Express API, and MongoDB Atlas.
